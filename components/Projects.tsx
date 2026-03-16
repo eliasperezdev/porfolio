@@ -36,7 +36,7 @@ export default function Projects() {
           <div className="project-card bg-surface p-10 md:col-span-2 grid md:grid-cols-2 gap-12 items-center hover:bg-[#17172a] transition-colors duration-200">
             <div>
               <div className="flex justify-between items-center mb-6">
-                <span className="font-mono text-[0.7rem] text-muted tracking-[0.1em]">2024</span>
+                <span className="font-mono text-[0.7rem] text-muted tracking-[0.1em]">2026</span>
                 <span className="font-mono text-[0.65rem] text-amber border border-amber px-2 py-0.5 opacity-70 tracking-[0.1em]">SaaS · IA</span>
               </div>
               <h3 className="font-syne font-bold text-[1.4rem] text-snow leading-tight mb-3">
@@ -71,7 +71,7 @@ export default function Projects() {
           {/* CARD 2 — Booking System */}
           <div className="project-card bg-surface p-10 hover:bg-[#17172a] transition-colors duration-200">
             <div className="flex justify-between items-center mb-6">
-              <span className="font-mono text-[0.7rem] text-muted tracking-[0.1em]">2024</span>
+              <span className="font-mono text-[0.7rem] text-muted tracking-[0.1em]">2026</span>
               <span className="font-mono text-[0.65rem] text-amber border border-amber px-2 py-0.5 opacity-70 tracking-[0.1em]">API · GraphQL</span>
             </div>
             <h3 className="font-syne font-bold text-[1.4rem] text-snow leading-tight mb-3">
@@ -91,7 +91,7 @@ export default function Projects() {
           {/* CARD 3 — Ecommerce */}
           <div className="project-card bg-surface p-10 hover:bg-[#17172a] transition-colors duration-200">
             <div className="flex justify-between items-center mb-6">
-              <span className="font-mono text-[0.7rem] text-muted tracking-[0.1em]">2024</span>
+              <span className="font-mono text-[0.7rem] text-muted tracking-[0.1em]">2026</span>
               <span className="font-mono text-[0.65rem] text-amber border border-amber px-2 py-0.5 opacity-70 tracking-[0.1em]">Ecommerce · Full-stack</span>
             </div>
             <h3 className="font-syne font-bold text-[1.4rem] text-snow leading-tight mb-3">

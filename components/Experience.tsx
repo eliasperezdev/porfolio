@@ -3,22 +3,33 @@ import SectionHeader from './SectionHeader'
 
 const experiences = [
   {
-    period: '2022 — presente',
-    company: 'Empresa XYZ',
-    role: 'Senior Full-Stack Engineer',
-    desc: 'Lideré el rediseño arquitectónico del backend principal, migrando de un monolito a una arquitectura en capas con DDD. Implementé sistemas de caché con Redis que redujeron la latencia en un 60%.',
-  },
-  {
-    period: '2020 — 2022',
-    company: 'Startup ABC',
-    role: 'Frontend Developer',
-    desc: 'Desarrollé la interfaz principal del producto en React con animaciones complejas y un sistema de design tokens. Colaboré en la definición de contratos de API compartidos con el equipo de backend.',
-  },
-  {
-    period: '2019 — 2020',
+    period: '2024 — presente',
     company: 'Freelance',
-    role: 'Desarrollador independiente',
-    desc: 'Proyectos de producto web para clientes en Argentina y España. Entrega de MVPs completos en ciclos cortos, con foco en código mantenible y documentación viva.',
+    role: 'Desarrollador Backend / Full-Stack',
+    desc: 'Desarrollo de APIs y aplicaciones web enfocadas en arquitectura backend, integración de servicios externos y despliegue de aplicaciones.',
+    techs: 'Node.js, TypeScript, Fastify, Next.js, PostgreSQL, MySQL, Redis, GraphQL',
+    bullets: [
+      'Desarrollo de APIs REST y GraphQL',
+      'Diseño de modelos de datos y bases de datos relacionales',
+      'Integración de servicios externos (pagos, APIs de IA)',
+      'Implementación de autenticación y control de acceso',
+      'Despliegue y configuración de servicios en servidores (Linux, Docker, Coolify)',
+      'Gestión de dominios, variables de entorno y configuración de infraestructura básica',
+      'Uso de Redis para cache y optimización de rendimiento',
+    ],
+  },
+  {
+    period: '2022 — 2 meses',
+    company: 'Programa Alkemy',
+    role: 'Desarrollador Full-Stack',
+    desc: 'Participación en un equipo de desarrollo trabajando bajo metodología ágil para construir una aplicación web completa.',
+    techs: '',
+    bullets: [
+      'Trabajo colaborativo con Git y GitHub',
+      'Desarrollo de funcionalidades backend con TypeScript',
+      'Integración de APIs y manejo de estado',
+      'Participación en planificación y revisión de código',
+    ],
   },
 ]
 
@@ -45,7 +56,20 @@ export default function Experience() {
                 <div className="font-syne font-bold text-[1.1rem] text-snow leading-tight mb-3">
                   {exp.role}
                 </div>
-                <p className="text-[0.9rem] text-muted leading-[1.7]">{exp.desc}</p>
+                <p className="text-[0.9rem] text-muted leading-[1.7] mb-3">{exp.desc}</p>
+                {exp.techs && (
+                  <p className="font-mono text-[0.75rem] text-amber mb-3">{exp.techs}</p>
+                )}
+                {exp.bullets.length > 0 && (
+                  <ul className="space-y-1">
+                    {exp.bullets.map((b) => (
+                      <li key={b} className="text-[0.85rem] text-muted leading-[1.6] flex gap-2">
+                        <span className="text-amber mt-[0.35em] shrink-0">›</span>
+                        {b}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             </div>
           </RevealSection>
