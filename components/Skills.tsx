@@ -1,45 +1,43 @@
 import RevealSection from './RevealSection'
 import SectionHeader from './SectionHeader'
 
-interface SkillItem {
-  name: string
-  pct: number
-}
-
 interface SkillGroup {
   title: string
-  items: SkillItem[]
+  items: string[]
 }
 
 const groups: SkillGroup[] = [
   {
     title: 'FRONTEND',
     items: [
-      { name: 'React / Next.js', pct: 92 },
-      { name: 'Svelte', pct: 85 },
-      { name: 'TypeScript', pct: 90 },
-      { name: 'Three.js', pct: 75 },
-      { name: 'CSS / Animation', pct: 88 },
+      'React / Next.js',
+      'Vite',
+      'TypeScript',
+      'JavaScript',
+      'Tailwind CSS',
     ],
   },
   {
     title: 'BACKEND',
     items: [
-      { name: 'Node.js', pct: 90 },
-      { name: 'Arquitectura por capas', pct: 88 },
-      { name: 'Redis / Caching', pct: 82 },
-      { name: 'REST / API Design', pct: 92 },
-      { name: 'WebSockets', pct: 80 },
+      'Node.js / Express',
+      'Fastify',
+      'Python / Django',
+      'Redis',
+      'REST / GraphQL',
+      'PostgreSQL / MySQL',
     ],
   },
   {
-    title: 'AI / TOOLS',
+    title: 'INFRA & ARCH',
     items: [
-      { name: 'LLM Integration', pct: 88 },
-      { name: 'Prompt Engineering', pct: 85 },
-      { name: 'Claude Code / AI Workflows', pct: 82 },
-      { name: 'System Design', pct: 90 },
-      { name: 'Git / Monorepos', pct: 87 },
+      'LLM Integration',
+      'Prompt Engineering',
+      'AI Workflows',
+      'System Design',
+      'Git / Monorepos',
+      'VPS / Coolify',
+      'DevOps',
     ],
   },
 ]
@@ -58,14 +56,16 @@ export default function Skills() {
               <div className="font-mono text-[0.7rem] text-amber tracking-[0.12em] mb-6 pb-3 border-b border-stroke">
                 {group.title}
               </div>
-              {group.items.map(({ name, pct }) => (
-                <div key={name} className="flex justify-between items-center mb-4">
-                  <span className="text-[0.85rem] text-cream">{name}</span>
-                  <div className="w-20 h-[3px] bg-dim relative">
-                    <div className="absolute inset-y-0 left-0 bg-amber" style={{ width: `${pct}%` }} />
-                  </div>
-                </div>
-              ))}
+              <div className="flex flex-wrap gap-2">
+                {group.items.map((name) => (
+                  <span
+                    key={name}
+                    className="font-mono text-[0.72rem] text-cream border border-stroke px-3 py-1 hover:border-amber hover:text-amber transition-colors duration-200"
+                  >
+                    {name}
+                  </span>
+                ))}
+              </div>
             </div>
           ))}
         </div>
