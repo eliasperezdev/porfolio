@@ -23,6 +23,7 @@ const syneMono = Syne_Mono({
 const BASE_URL = 'https://eliasperez.com.ar'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(BASE_URL),
   title: 'Elias Daniel Perez — Full-Stack Developer & System Design',
   description:
     'Full-Stack Developer especializado en React, Next.js y arquitectura de sistemas. Construyo aplicaciones web escalables con TypeScript, Node.js y diseño orientado al producto.',
