@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Fondo oscuro con esquinas redondeadas -->
+  <rect width="32" height="32" rx="6" fill="#0a0a0f"/>
+  <!-- Letra E -->
+  <rect x="7" y="8" width="7" height="2" fill="#e8a030"/>
+  <rect x="7" y="8" width="2" height="16" fill="#e8a030"/>
+  <rect x="7" y="15" width="5" height="2" fill="#e8a030"/>
+  <rect x="7" y="22" width="7" height="2" fill="#e8a030"/>
+  <!-- Letra P -->
+  <rect x="17" y="8" width="2" height="16" fill="#e8a030"/>
+  <rect x="17" y="8" width="6" height="2" fill="#e8a030"/>
+  <rect x="17" y="15" width="6" height="2" fill="#e8a030"/>
+  <rect x="23" y="8" width="2" height="9" fill="#e8a030"/>
+</svg>

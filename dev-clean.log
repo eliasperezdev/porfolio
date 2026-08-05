@@ -1,0 +1,171 @@
+
+> portfolio@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local, .env
+
+ ✓ Starting...
+ ✓ Ready in 2.3s
+ ○ Compiling / ...
+ ✓ Compiled / in 3.6s (520 modules)
+ GET / 200 in 3779ms
+ ○ Compiling /portfolio ...
+ ✓ Compiled /portfolio in 2.8s (516 modules)
+ GET /portfolio 200 in 2974ms
+ ✓ Compiled /_not-found in 139ms (505 modules)
+ GET /apple-icon 404 in 242ms
+ GET / 200 in 44ms
+ GET /portfolio 200 in 90ms
+ GET / 200 in 82ms
+ GET /_next/static/css/app/layout.css?v=1785895316135 404 in 57ms
+ GET /_next/static/chunks/webpack.js?v=1785895316135 404 in 60ms
+ GET /_next/static/chunks/main-app.js?v=1785895316135 404 in 57ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 60ms
+ ✓ Compiled /icon.svg in 310ms (285 modules)
+ GET /icon.svg?9235174b47216d90 200 in 392ms
+ ✓ Compiled /portfolio in 89ms (301 modules)
+ ⨯ Error: Cannot find module './948.js'
+Require stack:
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\webpack-runtime.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\app\portfolio\page.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\require.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\load-components.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\build\utils.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1225:15)
+    at C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\require-hook.js:55:36
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1311:12)
+    at mod.require (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:136:16)
+    at __webpack_require__.f.require (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\webpack-runtime.js:203:28)
+    at C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\webpack-runtime.js:116:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\webpack-runtime.js:115:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\webpack-runtime.js:167:22)
+    at C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\app\portfolio\page.js:1:22753
+    at Object.<anonymous> (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\app\portfolio\page.js:1:22802)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1311:12)
+    at mod.require (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:136:16)
+    at requirePage (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\.next\\server\\app\\portfolio\\page.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/portfolio'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1434ms (777 modules)
+ GET /portfolio 500 in 1915ms
+ ⨯ Error: Cannot find module './948.js'
+Require stack:
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\webpack-runtime.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\pages\_document.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\require.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\load-components.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\build\utils.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\dev\hot-middleware.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\dev\hot-reloader-webpack.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\router-utils\setup-dev-bundler.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\router-server.js
+- C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1225:15)
+    at C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\require-hook.js:55:36
+    at Function._load (node:internal/modules/cjs/loader:1055:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1311:12)
+    at mod.require (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:136:16)
+    at __webpack_require__.f.require (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\webpack-runtime.js:203:28)
+    at C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\webpack-runtime.js:116:40
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\webpack-runtime.js:115:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\webpack-runtime.js:167:22)
+    at C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\app\page.js:1:6365
+    at Object.<anonymous> (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\.next\server\app\page.js:1:6414)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:220:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1311:12)
+    at mod.require (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:136:16)
+    at requirePage (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\require.js:109:84)
+    at C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\load-components.js:103:26)
+    at async DevServer.findPageComponentsImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\next-server.js:714:36)
+    at async DevServer.findPageComponents (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\dev\next-dev-server.js:577:20)
+    at async DevServer.renderPageComponent (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\base-server.js:1910:24)
+    at async DevServer.renderToResponseImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\base-server.js:1962:32)
+    at async DevServer.pipeImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\base-server.js:922:25)
+    at async NextNodeServer.handleCatchallRenderRequest (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\next-server.js:272:17)
+    at async DevServer.handleRequestImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\base-server.js:818:17)
+    at async C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\dev\next-dev-server.js:339:20
+    at async Span.traceAsyncFn (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\trace\trace.js:154:20)
+    at async DevServer.handleRequest (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\dev\next-dev-server.js:336:24)
+    at async invokeRender (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\router-server.js:179:21)
+    at async handleRequest (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\router-server.js:359:24)
+    at async requestHandlerImpl (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\router-server.js:383:13)
+    at async Server.requestListener (C:\Users\elias\OneDrive\Escritorio\Proyectos\porfolio\node_modules\next\dist\server\lib\start-server.js:141:13) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\.next\\server\\webpack-runtime.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\.next\\server\\pages\\_document.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\require.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\load-components.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\build\\utils.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\dev\\hot-middleware.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\dev\\hot-reloader-webpack.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\lib\\router-utils\\setup-dev-bundler.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\lib\\router-server.js',
+    'C:\\Users\\elias\\OneDrive\\Escritorio\\Proyectos\\porfolio\\node_modules\\next\\dist\\server\\lib\\start-server.js'
+  ],
+  page: '/'
+}
+ GET / 500 in 43ms
+^C^C
