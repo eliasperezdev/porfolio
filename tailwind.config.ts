@@ -5,15 +5,24 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: '#0a0a0f',
-        bg2: '#0f0f18',
-        surface: '#14141f',
-        stroke: '#1e1e30',
-        amber: { DEFAULT: '#e8a030', 2: '#f5c060' },
-        cream: '#d8d8e8',
-        muted: '#6060a0',
+        bg: 'var(--bg-global)',
+        surface: 'var(--tech-surface)',
+        stroke: 'var(--tech-border)',
+        amber: { DEFAULT: 'var(--tech-accent)', 2: '#f5c060' },
+        cream: 'var(--text-main)',
+        muted: 'var(--text-muted)',
         dim: '#2a2a48',
         snow: '#f0f0fc',
+        ideas: {
+          surface: 'var(--ideas-surface)',
+          border: 'var(--ideas-border)',
+          accent: 'var(--ideas-accent)',
+        },
+        creative: {
+          surface: 'var(--creative-surface)',
+          border: 'var(--creative-border)',
+          accent: 'var(--creative-accent)',
+        },
       },
       fontFamily: {
         sans: ['var(--font-inter)', 'sans-serif'],

@@ -3,7 +3,7 @@ import SectionHeader from './SectionHeader'
 
 function Tag({ children }: { children: string }) {
   return (
-    <span className="font-mono text-[0.65rem] text-cream/70 bg-bg2 border border-stroke px-2 py-1 tracking-[0.05em]">
+    <span className="font-mono text-[0.65rem] text-cream/70 bg-surface border border-stroke px-2 py-1 tracking-[0.05em]">
       {children}
     </span>
   )
@@ -53,7 +53,7 @@ export default function Projects() {
                 <LinkBtn href="https://github.com/eliasperezdev/api-nutriia">GitHub Backend</LinkBtn>
               </div>
             </div>
-            <div className="bg-bg2 border border-stroke p-6 font-mono text-[0.75rem] text-muted leading-[1.8] min-h-[200px]">
+            <div className="bg-surface border border-stroke p-6 font-mono text-[0.75rem] text-muted leading-[1.8] min-h-[200px]">
               <span className="code-comment">// adapt-recipe.service.ts</span><br />
               <span className="code-keyword">async</span> <span className="code-func">adaptRecipe</span>(<br />
               &nbsp;&nbsp;recipe: <span className="code-keyword">Recipe</span>,<br />
