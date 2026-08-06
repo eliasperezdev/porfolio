@@ -28,6 +28,7 @@ const config: Config = {
         sans: ['var(--font-inter)', 'sans-serif'],
         syne: ['var(--font-syne)', 'sans-serif'],
         mono: ['var(--font-syne-mono)', 'monospace'],
+        fraunces: ['var(--font-fraunces)', 'serif'],
       },
     },
   },
