@@ -27,7 +27,7 @@ export default function Hero() {
           ver proyectos
         </a>
         <a
-          href="#contact"
+          href="#contacto"
           className="font-mono text-[0.8rem] tracking-[0.08em] text-muted px-8 py-3 no-underline border border-dim transition-[color,border-color,transform] duration-200 hover:text-amber hover:border-amber hover:-translate-y-0.5"
         >
           hablemos

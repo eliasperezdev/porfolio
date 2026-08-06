@@ -35,7 +35,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="relative z-[1] max-w-[1100px] mx-auto px-12 pb-32">
+    <section id="contacto" className="relative z-[1] max-w-[1100px] mx-auto px-12 pb-32">
       <RevealSection>
         <SectionHeader tag="// 04" title="Contacto" />
       </RevealSection>

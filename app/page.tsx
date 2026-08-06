@@ -1,21 +1,73 @@
+import Hero from '@/components/brand/Hero'
+import ContactCTA from '@/components/brand/ContactCTA'
+import LevelBlock from '@/components/brand/LevelBlock'
+import SocialLinks from '@/components/shared/SocialLinks'
+
+const levels = [
+  {
+    title: 'Sistemas',
+    description:
+      'Diseño APIs, productos e infraestructura para sistemas claros, mantenibles y preparados para crecer.',
+    accent: 'tech' as const,
+    href: '/portfolio',
+  },
+  {
+    title: 'Blog',
+    description:
+      'Escribo sobre sistemas, decisiones técnicas y patrones que aparecen también fuera del código.',
+    accent: 'ideas' as const,
+    href: '/blog',
+  },
+  {
+    title: 'Hobbies',
+    description: 'Origami y cocina, compartidos directamente desde Instagram.',
+    accent: 'creative' as const,
+    href: 'https://www.instagram.com/craftman.elias/',
+  },
+]
+
 export default function Page() {
   return (
-    <main className="relative z-[1] min-h-screen flex flex-col items-center justify-center px-6 text-center">
-      <p className="font-mono text-[0.75rem] text-amber tracking-[0.15em] mb-6">
-        ELIAS DANIEL PEREZ
-      </p>
-      <h1 className="font-syne font-extrabold text-[clamp(2.5rem,7vw,5.5rem)] text-snow leading-none mb-6">
-        Arquitecto de Sistemas<span className="text-amber">.</span>
-      </h1>
-      <p className="max-w-[520px] text-base text-muted leading-[1.8] mb-10">
-        Nueva home en construcción. Mientras tanto, podés conocer mi trabajo técnico.
-      </p>
-      <a
-        href="/portfolio"
-        className="font-mono text-[0.8rem] tracking-[0.08em] bg-amber text-bg px-8 py-3 font-bold no-underline transition-[background,transform] duration-200 hover:bg-amber-2 hover:-translate-y-0.5"
-      >
-        ver portfolio →
-      </a>
-    </main>
+    <>
+      <nav className="relative z-[1] mx-auto flex max-w-6xl items-center justify-between px-6 py-10 md:px-12">
+        <a
+          href="/"
+          aria-label="Elias Daniel Perez, inicio"
+          className="font-syne text-xl font-extrabold tracking-tight text-snow no-underline"
+        >
+          PEREZ ELIAS DANIEL
+        </a>
+        <a
+          href="/portfolio#contacto"
+          className="font-mono text-[0.7rem] tracking-[0.12em] text-muted no-underline transition-colors duration-200 hover:text-cream focus-visible:text-cream"
+        >
+          Contacto
+        </a>
+      </nav>
+
+      <main>
+        <Hero />
+
+        <section
+          aria-labelledby="levels-title"
+          className="relative z-[1] mx-auto max-w-6xl px-6 pb-8 md:px-12 md:pb-16"
+        >
+          <h2 id="levels-title" className="sr-only">
+            Explorar el trabajo y los intereses de Elias
+          </h2>
+          <div className="flex flex-col gap-6">
+            {levels.map((level) => (
+              <LevelBlock key={level.title} {...level} />
+            ))}
+          </div>
+        </section>
+        <ContactCTA />
+      </main>
+
+      <footer className="relative z-[1] mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 border-t border-stroke/50 px-6 py-10 text-sm text-muted md:flex-row md:px-12">
+        <p>© {new Date().getFullYear()} Perez Elias Daniel. Todos los derechos reservados.</p>
+        <SocialLinks />
+      </footer>
+    </>
   )
 }
