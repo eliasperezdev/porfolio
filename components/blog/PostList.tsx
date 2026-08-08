@@ -3,6 +3,7 @@ import type { BlogPost } from '@/lib/blog/types'
 
 type PostListProps = {
   posts: BlogPost[]
+  limit?: number
 }
 
 const dateFormatter = new Intl.DateTimeFormat('es-AR', {
@@ -11,14 +12,14 @@ const dateFormatter = new Intl.DateTimeFormat('es-AR', {
   year: 'numeric',
 })
 
-export function PostList({ posts }: PostListProps) {
+export function PostList({ posts, limit = 5 }: PostListProps) {
   if (posts.length === 0) {
     return <p className="text-sm text-cream/60">Todavía no hay publicaciones disponibles.</p>
   }
 
   return (
     <div className="flex flex-col gap-8">
-      {posts.slice(0, 5).map((post) => (
+      {posts.slice(0, limit).map((post) => (
         <article key={post.slug} className="group relative flex flex-col gap-2">
           <div className="flex flex-wrap items-center gap-3 text-sm text-cream/50">
             <time dateTime={post.date}>{dateFormatter.format(new Date(`${post.date}T00:00:00`))}</time>

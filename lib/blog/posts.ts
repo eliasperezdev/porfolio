@@ -82,3 +82,7 @@ export function getAvailableTags(): string[] {
     a.localeCompare(b, 'es'),
   )
 }
+
+export function getPostsByTag(tag: string): BlogPost[] {
+  return getAllPosts().filter((post) => post.tags.some((postTag) => postTag === tag))
+}

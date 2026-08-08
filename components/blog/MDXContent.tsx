@@ -1,11 +1,26 @@
 import Image from 'next/image'
 import { compileMDX } from 'next-mdx-remote/rsc'
+import rehypePrettyCode from 'rehype-pretty-code'
+import { CopyCodeButton } from './CopyCodeButton'
 
 type MDXContentProps = { source: string }
 
 export async function MDXContent({ source }: MDXContentProps) {
   const { content } = await compileMDX({
     source,
+    options: {
+      mdxOptions: {
+        rehypePlugins: [
+          [
+            rehypePrettyCode,
+            {
+              theme: 'github-dark',
+              keepBackground: false,
+            },
+          ],
+        ],
+      },
+    },
     components: {
       blockquote: ({ children }) => (
         <blockquote className="my-10 border-l-4 border-ideas-accent py-2 pl-5 text-xl italic leading-relaxed text-cream/90">
@@ -22,11 +37,30 @@ export async function MDXContent({ source }: MDXContentProps) {
           className="my-3 h-auto w-full rounded-sm border border-ideas-border"
         />
       ),
-      pre: ({ children }) => (
-        <pre className="my-8 max-w-full overflow-x-auto rounded-sm border border-ideas-border bg-ideas-surface p-5 text-sm leading-relaxed text-cream/90">
-          {children}
-        </pre>
-      ),
+      pre: ({ children, ...props }) => {
+        const language = (props as { 'data-language'?: unknown })['data-language']
+        const languageLabel = typeof language === 'string' ? language : undefined
+
+        return (
+          <div data-code-block className="relative my-8 max-w-full">
+            {languageLabel && (
+              <div className="rounded-t-sm border border-b-0 border-ideas-border bg-ideas-surface px-5 py-2 font-mono text-[11px] uppercase tracking-wider text-cream/50">
+                {languageLabel}
+              </div>
+            )}
+            <pre
+              {...props}
+              className="max-w-full overflow-x-auto rounded-sm border border-ideas-border bg-ideas-surface p-5 pr-24 text-sm leading-relaxed text-cream/90 data-[language]:rounded-t-none"
+            >
+              {children}
+            </pre>
+            <CopyCodeButton />
+            <span className="sr-only" aria-live="polite">
+              El código puede copiarse al portapapeles.
+            </span>
+          </div>
+        )
+      },
       p: ({ children }) => <p className="my-6 leading-[1.75] text-cream/85">{children}</p>,
       a: ({ href, children }) => (
         <a
