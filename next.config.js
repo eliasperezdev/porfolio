@@ -4,6 +4,18 @@ const nextConfig = {
   // Activa gzip/brotli en las respuestas HTTP → archivos más pequeños → carga más rápida
   compress: true,
 
+  // ── Imágenes remotas ───────────────────────────────────────────────────────
+  // Permite optimizar las imágenes editoriales alojadas en Cloudinary.
+  images: {
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'res.cloudinary.com',
+        pathname: '/dymlssv1x/image/upload/**',
+      },
+    ],
+  },
+
   // ── Headers HTTP ─────────────────────────────────────────────────────────
   async headers() {
     return [
