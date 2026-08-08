@@ -29,13 +29,14 @@ export async function MDXContent({ source }: MDXContentProps) {
       ),
       h3: ({ children }) => <h2 className="mb-5 mt-12 font-fraunces text-2xl text-cream">{children}</h2>,
       img: ({ src, alt }) => (
-        <Image
-          src={src as string}
-          alt={alt as string}
-          width={1200}
-          height={800}
-          className="my-3 h-auto w-full rounded-sm border border-ideas-border"
-        />
+          <Image
+            src={src as string}
+            alt={alt || 'Imagen del artículo'}
+            width={1200}
+            height={800}
+            sizes="(max-width: 680px) 100vw, 680px"
+            className="my-3 h-auto w-full rounded-sm border border-ideas-border"
+          />
       ),
       pre: ({ children, ...props }) => {
         const language = (props as { 'data-language'?: unknown })['data-language']
@@ -50,7 +51,9 @@ export async function MDXContent({ source }: MDXContentProps) {
             )}
             <pre
               {...props}
-              className="max-w-full overflow-x-auto rounded-sm border border-ideas-border bg-ideas-surface p-5 pr-24 text-sm leading-relaxed text-cream/90 data-[language]:rounded-t-none"
+              tabIndex={0}
+              aria-label={languageLabel ? `Código ${languageLabel}` : 'Bloque de código'}
+              className="max-w-full overflow-x-auto rounded-sm border border-ideas-border bg-ideas-surface p-5 pr-24 text-sm leading-relaxed text-cream/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ideas-accent data-[language]:rounded-t-none"
             >
               {children}
             </pre>

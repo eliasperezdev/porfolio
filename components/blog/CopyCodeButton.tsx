@@ -21,8 +21,10 @@ export function CopyCodeButton() {
       textarea.style.opacity = '0'
       document.body.appendChild(textarea)
       textarea.select()
-      document.execCommand('copy')
+      const copiedWithFallback = document.execCommand('copy')
       textarea.remove()
+
+      if (!copiedWithFallback) return
     }
 
     setCopied(true)
@@ -34,6 +36,7 @@ export function CopyCodeButton() {
       type="button"
       onClick={copyCode}
       aria-label={copied ? 'Código copiado' : 'Copiar código'}
+      aria-live="polite"
       className="absolute right-3 top-2 rounded border border-ideas-border bg-ideas-surface px-2.5 py-1 text-xs text-cream/70 transition-colors hover:border-ideas-accent hover:text-ideas-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ideas-accent"
     >
       {copied ? 'Copiado' : 'Copiar'}
