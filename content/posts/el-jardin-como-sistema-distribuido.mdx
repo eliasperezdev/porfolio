@@ -1,0 +1,42 @@
+---
+title: "El jardín como sistema distribuido"
+date: "2025-05-18"
+tags: ["sistemas naturales", "jardinería"]
+excerpt: "Cada planta toma decisiones locales sin coordinación central."
+---
+
+Un jardín puede leerse como un sistema distribuido: cada planta responde a su entorno y, al hacerlo, modifica las condiciones de las demás.
+
+Cuando empecé a plantar tomates en el balcón, mi enfoque fue el mismo que cuando configuro un servidor: control absoluto. Quería medir el agua exacta, los nutrientes precisos y la luz calculada al milímetro. Como era de esperarse, casi los mato en la primera semana.
+
+Lo que tardé en entender es que un jardín no funciona como un script que se ejecuta de arriba hacia abajo. Funciona como una arquitectura de microservicios.
+
+> *Cada planta toma decisiones locales basándose en su entorno inmediato, sin necesidad de un controlador central que le diga cuándo crecer.*
+
+Si observamos las raíces, son el sistema de *telemetry* y *networking* perfecto. Recopilan datos sobre humedad, temperatura y composición del suelo de forma continua. Cuando los recursos escasean, no hay un `kernel panic`. En su lugar, el sistema degrada su funcionamiento de forma elegante: caen hojas viejas para preservar el tallo principal.
+
+![Planta de tomate brotando](https://images.unsplash.com/photo-1592424045642-1e3518a4a754?q=80&w=1200&auto=format&fit=crop)
+
+*Un nodo del clúster intentando alcanzar el sol de la tarde.*
+
+### El patrón de tolerancia a fallos
+
+Pensá en esto en términos de código. Si intentáramos simular el comportamiento de una sola maceta, probablemente terminaríamos con una clase enorme llena de condicionales frágiles:
+
+```typescript
+class TomatoPlant {
+  private moisture: number;
+  private sunlight: number;
+
+  updateState() {
+    // Este if es un single point of failure
+    if (this.moisture < 20 && this.sunlight > 80) {
+      this.triggerStressResponse();
+    }
+  }
+}
+```
+
+Pero la naturaleza no usa condicionales estrictos; usa bucles de retroalimentación (*feedback loops*) continuos. Es una resiliencia asombrosa. Quizás la próxima vez que diseñe un sistema distribuido, mire menos la documentación de Kubernetes y pase más tiempo observando cómo las enredaderas asignan sus recursos.
+
+Este blog no tiene sección de comentarios. Si el post te hizo pensar en algo o querés corregirme un dato sobre botánica, [sigamos la conversación en Twitter/X](https://twitter.com/intent/tweet?text=Leyendo%20%27El%20jard%C3%ADn%20como%20sistema%20distribuido%27%20en%20Emergent...).
