@@ -9,7 +9,7 @@ export default function Nav() {
           ['proyectos', '#projects'],
           ['skills', '#skills'],
           ['experiencia', '#experience'],
-          ['contacto', '#contact'],
+          ['contacto', '#contacto'],
         ].map(([label, href]) => (
           <li key={href}>
             <a

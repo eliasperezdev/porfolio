@@ -44,7 +44,7 @@ const groups: SkillGroup[] = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="relative z-[1] max-w-[1100px] mx-auto px-12">
+    <section id="skills" className="relative z-[1] max-w-[1100px] mx-auto px-4 sm:px-12 min-w-0">
       <RevealSection>
         <SectionHeader tag="// 02" title="Skills" />
       </RevealSection>

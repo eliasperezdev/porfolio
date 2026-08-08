@@ -2,6 +2,36 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer utilities {
+  .links-page {
+    background-image: radial-gradient(circle at 50% 0%, #1e1e30 0%, transparent 50%);
+  }
+
+  .links-link-icon {
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+
+  .links-link:hover .links-link-icon,
+  .links-link:focus-visible .links-link-icon {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  .links-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .links-link,
+  .links-link-icon {
+    transition: none;
+  }
+}
+
 :root {
   --bg-global: #0a0a0f;
   --text-main: #d8d8e8;

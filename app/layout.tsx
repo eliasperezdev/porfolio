@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Inter, Syne, Syne_Mono } from 'next/font/google'
+import { Fraunces, Inter, Syne, Syne_Mono } from 'next/font/google'
 import './globals.css'
 
 const inter = Inter({
@@ -18,6 +18,13 @@ const syneMono = Syne_Mono({
   subsets: ['latin'],
   weight: ['400'],
   variable: '--font-syne-mono',
+})
+
+const fraunces = Fraunces({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  style: ['normal', 'italic'],
+  variable: '--font-fraunces',
 })
 
 const BASE_URL = 'https://eliasperez.com.ar'
@@ -157,7 +164,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="es" className="scroll-smooth">
       <body
-        className={`${inter.variable} ${syne.variable} ${syneMono.variable} bg-bg text-cream font-sans font-light leading-[1.7] overflow-x-hidden`}
+        className={`${inter.variable} ${syne.variable} ${syneMono.variable} ${fraunces.variable} bg-bg text-cream font-sans font-light leading-[1.7] overflow-x-hidden`}
       >
         <script
           type="application/ld+json"

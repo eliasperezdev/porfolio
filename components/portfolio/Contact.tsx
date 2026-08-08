@@ -35,7 +35,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="relative z-[1] max-w-[1100px] mx-auto px-12 pb-32">
+    <section id="contacto" className="relative z-[1] max-w-[1100px] mx-auto px-4 sm:px-12 pb-32 min-w-0">
       <RevealSection>
         <SectionHeader tag="// 04" title="Contacto" />
       </RevealSection>
@@ -43,7 +43,7 @@ export default function Contact() {
       <RevealSection>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
           <div>
-            <h3 className="font-syne font-extrabold text-[3rem] text-snow leading-[1.1] mb-6">
+            <h3 className="font-syne font-extrabold text-[clamp(2.25rem,8vw,3rem)] text-snow leading-[1.1] mb-6 break-words">
               Trabajemos<br />
               <span className="text-amber">juntos.</span>
             </h3>
@@ -59,7 +59,7 @@ export default function Contact() {
                 <a
                   key={label}
                   href={href}
-                  className="contact-link font-mono text-[0.8rem] text-muted no-underline tracking-[0.05em] flex items-center gap-3 transition-colors duration-200 hover:text-snow"
+                  className="contact-link font-mono text-[0.8rem] text-muted no-underline tracking-[0.05em] flex items-start gap-3 min-w-0 break-all transition-colors duration-200 hover:text-snow"
                 >
                   {label}
                 </a>
