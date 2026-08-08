@@ -24,7 +24,7 @@ function LinkBtn({ href, children }: { href: string; children: string }) {
 
 export default function Projects() {
   return (
-    <section id="projects" className="relative z-[1] max-w-[1100px] mx-auto px-12">
+    <section id="projects" className="relative z-[1] max-w-[1100px] mx-auto px-4 sm:px-12 min-w-0">
       <RevealSection>
         <SectionHeader tag="// 01" title="Proyectos" />
       </RevealSection>
@@ -33,9 +33,9 @@ export default function Projects() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-stroke">
 
           {/* FEATURED — NutriIA */}
-          <div className="project-card bg-surface p-10 md:col-span-2 grid md:grid-cols-2 gap-12 items-center hover:bg-[#17172a] transition-colors duration-200">
+          <div className="project-card bg-surface p-6 sm:p-10 md:col-span-2 grid md:grid-cols-2 gap-12 items-center hover:bg-[#17172a] transition-colors duration-200 min-w-0">
             <div>
-              <div className="flex justify-between items-center mb-6">
+              <div className="flex flex-wrap justify-between items-center gap-2 mb-6">
                 <span className="font-mono text-[0.7rem] text-muted tracking-[0.1em]">2026</span>
                 <span className="font-mono text-[0.65rem] text-amber border border-amber px-2 py-0.5 opacity-70 tracking-[0.1em]">SaaS · IA</span>
               </div>
@@ -69,8 +69,8 @@ export default function Projects() {
           </div>
 
           {/* CARD 2 — Booking System */}
-          <div className="project-card bg-surface p-10 hover:bg-[#17172a] transition-colors duration-200">
-            <div className="flex justify-between items-center mb-6">
+          <div className="project-card bg-surface p-6 sm:p-10 hover:bg-[#17172a] transition-colors duration-200 min-w-0">
+            <div className="flex flex-wrap justify-between items-center gap-2 mb-6">
               <span className="font-mono text-[0.7rem] text-muted tracking-[0.1em]">2026</span>
               <span className="font-mono text-[0.65rem] text-amber border border-amber px-2 py-0.5 opacity-70 tracking-[0.1em]">API · GraphQL</span>
             </div>
@@ -89,8 +89,8 @@ export default function Projects() {
           </div>
 
           {/* CARD 3 — Ecommerce */}
-          <div className="project-card bg-surface p-10 hover:bg-[#17172a] transition-colors duration-200">
-            <div className="flex justify-between items-center mb-6">
+          <div className="project-card bg-surface p-6 sm:p-10 hover:bg-[#17172a] transition-colors duration-200 min-w-0">
+            <div className="flex flex-wrap justify-between items-center gap-2 mb-6">
               <span className="font-mono text-[0.7rem] text-muted tracking-[0.1em]">2026</span>
               <span className="font-mono text-[0.65rem] text-amber border border-amber px-2 py-0.5 opacity-70 tracking-[0.1em]">Ecommerce · Full-stack</span>
             </div>

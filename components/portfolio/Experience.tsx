@@ -35,7 +35,7 @@ const experiences = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="relative z-[1] max-w-[1100px] mx-auto px-12">
+    <section id="experience" className="relative z-[1] max-w-[1100px] mx-auto px-4 sm:px-12 min-w-0">
       <RevealSection>
         <SectionHeader tag="// 03" title="Experiencia" />
       </RevealSection>

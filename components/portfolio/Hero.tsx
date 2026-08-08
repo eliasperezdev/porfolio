@@ -1,11 +1,11 @@
 export default function Hero() {
   return (
-    <div id="hero" className="relative min-h-screen flex flex-col justify-center px-16 z-[1]">
+    <div id="hero" className="relative min-h-screen flex flex-col justify-center px-6 sm:px-16 z-[1] min-w-0">
       <div className="font-mono text-[0.75rem] text-amber tracking-[0.15em] mb-6 anim-fade-up-1">
         // software engineer &amp; architect
       </div>
 
-      <h1 className="font-syne font-extrabold leading-none text-snow mb-1 anim-fade-up-2 text-[clamp(3.5rem,8vw,7rem)]">
+      <h1 className="font-syne font-extrabold leading-none text-snow mb-1 anim-fade-up-2 text-[clamp(2.75rem,8vw,7rem)] break-words">
         Elias Daniel<br />
         <span className="text-amber">Perez.</span>
       </h1>
