@@ -5,7 +5,7 @@ import { RelatedPosts } from '@/components/blog/RelatedPosts'
 import { getAllPosts, getPostBySlug } from '@/lib/blog/posts'
 
 type BlogPostPageProps = {
-  params: { slug: string }
+  params: Promise<{ slug: string }>
 }
 
 export function generateStaticParams() {
@@ -13,7 +13,8 @@ export function generateStaticParams() {
 }
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
-  const post = getPostBySlug(params.slug)
+  const { slug } = await params
+  const post = getPostBySlug(slug)
 
   if (!post) notFound()
 
