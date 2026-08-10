@@ -3,7 +3,7 @@ import { PostList } from '@/components/blog/PostList'
 import { getAvailableTags, getPostsByTag } from '@/lib/blog/posts'
 
 type BlogTagPageProps = {
-  params: { tag: string }
+  params: Promise<{ tag: string }>
 }
 
 function decodeTag(value: string): string {
@@ -18,8 +18,9 @@ export function generateStaticParams() {
   return getAvailableTags().map((tag) => ({ tag }))
 }
 
-export default function BlogTagPage({ params }: BlogTagPageProps) {
-  const tag = decodeTag(params.tag)
+export default async function BlogTagPage({ params }: BlogTagPageProps) {
+  const { tag: encodedTag } = await params
+  const tag = decodeTag(encodedTag)
   const posts = getPostsByTag(tag)
   const tagExists = getAvailableTags().includes(tag)
 
