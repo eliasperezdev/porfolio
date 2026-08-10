@@ -27,7 +27,7 @@ const config: Config = {
       fontFamily: {
         sans: ['var(--font-inter)', 'sans-serif'],
         syne: ['var(--font-syne)', 'sans-serif'],
-        mono: ['var(--font-syne-mono)', 'monospace'],
+        mono: ['var(--font-jetbrains-mono)', 'monospace'],
         fraunces: ['var(--font-fraunces)', 'serif'],
       },
     },

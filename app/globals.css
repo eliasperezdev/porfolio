@@ -131,6 +131,20 @@ body::before {
 .contact-link:hover::before { transform: translateX(4px); }
 
 /* ── CODE HIGHLIGHT ── */
+.data-highlighted-line {
+  background-color: color-mix(in srgb, var(--ideas-accent) 12%, transparent);
+  border-left: 2px solid var(--ideas-accent);
+  display: inline-block;
+  margin-left: -1.25rem;
+  padding-left: calc(1.25rem - 2px);
+  width: calc(100% + 2.5rem);
+}
+
+[data-code-block] pre code {
+  display: grid;
+  min-width: max-content;
+}
+
 .code-keyword { color: #7070d0; }
 .code-string  { color: #80c080; }
 .code-func    { color: var(--tech-accent); }
