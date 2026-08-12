@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { getAllPosts } from '@/lib/blog/posts'
+import { getAllProjects } from '@/lib/projects/projects'
 
 const SITE_URL = 'https://eliasperez.com.ar'
 
@@ -32,5 +33,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
-  return [...staticRoutes, ...postRoutes]
+  const projectRoutes: MetadataRoute.Sitemap = getAllProjects().map((project) => ({
+    url: `${SITE_URL}/portfolio/proyectos/${project.slug}`,
+    lastModified: new Date(`${project.year}-01-01T00:00:00Z`),
+    changeFrequency: 'monthly',
+    priority: project.featured ? 0.8 : 0.7,
+  }))
+
+  return [...staticRoutes, ...postRoutes, ...projectRoutes]
 }

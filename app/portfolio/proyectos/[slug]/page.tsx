@@ -1,6 +1,11 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { MDXContent } from '@/components/blog/MDXContent'
+import { AIUsage } from '@/components/portfolio/projects/AIUsage'
+import { DecisionList } from '@/components/portfolio/projects/DecisionList'
+import { EvidenceGrid } from '@/components/portfolio/projects/EvidenceGrid'
+import { ImpactGrid } from '@/components/portfolio/projects/ImpactGrid'
+import { ProjectSection } from '@/components/portfolio/projects/ProjectSection'
 import { ProjectCaseStudy } from '@/components/portfolio/projects/ProjectCaseStudy'
 import { getAllProjects, getProjectBySlug } from '@/lib/projects/projects'
 
@@ -25,5 +30,5 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   if (!project) notFound()
   const projects = getAllProjects()
   const index = projects.findIndex((candidate) => candidate.slug === project.slug)
-  return <ProjectCaseStudy project={project} previous={index > 0 ? projects[index - 1] : undefined} next={index < projects.length - 1 ? projects[index + 1] : undefined} content={<MDXContent source={project.content} />} />
+  return <ProjectCaseStudy project={project} previous={index > 0 ? projects[index - 1] : undefined} next={index < projects.length - 1 ? projects[index + 1] : undefined} content={<MDXContent source={project.content} components={{ AIUsage, DecisionList, EvidenceGrid, ImpactGrid, ProjectSection }} />} />
 }

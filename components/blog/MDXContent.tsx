@@ -1,11 +1,12 @@
 import Image from 'next/image'
 import { compileMDX } from 'next-mdx-remote/rsc'
+import type { ComponentType } from 'react'
 import rehypePrettyCode from 'rehype-pretty-code'
 import { CopyCodeButton } from './CopyCodeButton'
 
-type MDXContentProps = { source: string }
+type MDXContentProps = { source: string; components?: Record<string, ComponentType<any>> }
 
-export async function MDXContent({ source }: MDXContentProps) {
+export async function MDXContent({ source, components = {} }: MDXContentProps) {
   const { content } = await compileMDX({
     source,
     options: {
@@ -22,6 +23,7 @@ export async function MDXContent({ source }: MDXContentProps) {
       },
     },
     components: {
+      ...components,
       blockquote: ({ children }) => (
         <blockquote className="my-10 border-l-4 border-ideas-accent py-2 pl-5 text-xl italic leading-relaxed text-cream/90">
           {children}
