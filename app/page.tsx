@@ -19,6 +19,12 @@ const levels = [
     href: '/blog',
   },
   {
+    title: 'Log técnico',
+    description: 'Notas de arquitectura, debugging e infraestructura escritas desde problemas reales.',
+    accent: 'tech' as const,
+    href: '/technical-blog',
+  },
+  {
     title: 'Hobbies',
     description: 'Origami y cocina, compartidos directamente desde Instagram.',
     accent: 'creative' as const,

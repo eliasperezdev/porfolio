@@ -50,6 +50,26 @@
   --creative-accent: #a78edd;
 }
 
+::selection {
+  background: var(--tech-accent);
+  color: var(--bg-global);
+}
+
+/* ── TECHNICAL MDX ── */
+.prose-technical strong { color: #f0f0fc; font-weight: 500; }
+.prose-technical em { color: #f5c060; font-style: normal; }
+.prose-technical code:not(pre code) {
+  border: 1px solid var(--tech-border);
+  background: var(--tech-surface);
+  padding: .15rem .4rem;
+  color: #f5c060;
+  font-family: var(--font-syne-mono), monospace;
+  font-size: .85em;
+}
+.prose-technical ul, .prose-technical ol { margin: 1.25rem 0; padding-left: 1.5rem; }
+.prose-technical li { margin: .5rem 0; line-height: 1.8; }
+.prose-technical li::marker { color: var(--tech-accent); }
+
 /* ── GRID TEXTURE ── */
 body::before {
   content: '';
